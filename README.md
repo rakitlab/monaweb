@@ -29,6 +29,7 @@ Tiga halaman terpisah, disyaratkan untuk pengajuan aplikasi di Google Play. URL-
 | `/privasi` | `privasi.html` | Kebijakan Privasi: data yang dikumpulkan, izin Android, jalur Gemini, retensi, hak menurut UU PDP No. 27/2022 |
 | `/ketentuan` | `ketentuan.html` | Syarat Penggunaan: akun, paket, batas asisten Lisa, tanggung jawab, hukum yang berlaku |
 | `/hapus-akun` | `hapus-akun.html` | Permintaan penghapusan akun dan data, URL terpisah yang diminta Google Play |
+| `/s/<kode>` | `s/index.html` | Halaman publik link patungan dari app (rewrite di `vercel.json`). Hanya memanggil RPC `split_public` dan `split_mark_self_paid`; `noindex`, `no-store`, tanpa referrer. Sumber aslinya `web_share/split.html` di repo app. `rakitlab.space/s/<kode>` dialihkan ke sini. |
 
 Polanya sama seperti `index.html`: teks sumber bahasa Indonesia ditulis langsung di HTML supaya terbaca tanpa JavaScript, dan kamus `I18N_PAGE` di akhir berkas menerjemahkannya ke bahasa Inggris saat dijalankan. Kalau mengubah satu kalimat, ubah juga kuncinya di kamus — kunci adalah teks Indonesia yang utuh.
 
